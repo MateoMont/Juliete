@@ -1,16 +1,61 @@
-# React + Vite
+# JULIETE — Boutique Hotel Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and immersive landing page concept for JULIETE, a boutique hotel surrounded by nature and ocean.
 
-Currently, two official plugins are available:
+The project focuses on an elegant editorial aesthetic, subtle animations, immersive imagery, and a responsive experience across desktop and mobile devices.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Live Demo
 
-## React Compiler
+https://mateomont.github.io/Juliete/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Responsive design for desktop, tablet, and mobile
+- Immersive hero section with subtle parallax movement
+- Smooth entrance and scroll animations
+- Boutique hotel editorial layout
+- Suites showcase
+- Experience section
+- Image gallery
+- Booking section
+- Mobile navigation
+- Accessible navigation and image descriptions
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies
+
+- React
+- Vite
+- JavaScript
+- CSS
+- Framer Motion
+- Lucide React
+- GitHub Pages
+
+## Project Structure
+
+```text
+src/
+├── components/
+│   ├── Booking.jsx
+│   ├── Experience.jsx
+│   ├── Footer.jsx
+│   ├── Gallery.jsx
+│   ├── Hero.jsx
+│   ├── Hotel.jsx
+│   └── Suites.jsx
+├── App.jsx
+├── App.css
+└── index.css
+
+public/
+├── experience-ocean.jpg
+├── gallery-ocean.jpg
+├── gallery-room.jpg
+├── gallery-suite.jpg
+├── gallery-sunset.jpg
+├── hotel-facade.jpg
+├── hotel-hero.jpg
+├── suite-forest.jpg
+├── suite-garden.jpg
+└── suite-ocean.jpg
+```

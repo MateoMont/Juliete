@@ -1,0 +1,436 @@
+.hotel {
+  position: relative;
+  width: 100%;
+  background: #dfe3d8;
+  color: #182019;
+  overflow: hidden;
+}
+
+/* =========================================
+   GRID
+========================================= */
+
+.hotel-grid {
+  display: flex;
+  align-items: stretch;
+  min-height: 100vh;
+}
+
+/* =========================================
+   SPINE LABEL
+========================================= */
+
+.hotel-spine {
+  flex: 0 0 56px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-right: 1px solid rgba(24, 32, 25, 0.16);
+}
+
+.hotel-spine span {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  font-size: 10px;
+  font-weight: 400;
+
+  letter-spacing: 0.28em;
+
+  text-transform: uppercase;
+
+  color: #8f8068;
+}
+
+/* =========================================
+   TEXT COLUMN
+========================================= */
+
+.hotel-text {
+  flex: 0 0 42%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding: 70px 64px 70px 56px;
+}
+
+/* =========================================
+   HEADING
+========================================= */
+
+.hotel-heading {
+  margin: 0 0 34px;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 58px;
+
+  font-weight: 400;
+
+  line-height: 1.03;
+
+  letter-spacing: 0.005em;
+
+  color: #182019;
+}
+
+/* =========================================
+   BODY COPY
+========================================= */
+
+.hotel-copy {
+  margin: 0 0 22px;
+
+  max-width: 440px;
+
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  font-size: 15px;
+
+  font-weight: 400;
+
+  line-height: 1.75;
+
+  color: rgba(24, 32, 25, 0.76);
+}
+
+.hotel-copy--lead {
+  font-size: 16px;
+
+  color: rgba(24, 32, 25, 0.82);
+}
+
+/* =========================================
+   DROP CAP
+========================================= */
+
+.drop-cap {
+  float: left;
+
+  margin: 4px 9px 0 0;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 66px;
+
+  line-height: 0.78;
+
+  font-weight: 400;
+
+  color: #a9967a;
+}
+
+/* =========================================
+   CTA
+========================================= */
+
+.hotel-cta {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  margin-top: 14px;
+
+  width: fit-content;
+
+  color: #182019;
+
+  text-decoration: none;
+
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  font-size: 10px;
+
+  font-weight: 400;
+
+  letter-spacing: 0.16em;
+
+  text-transform: uppercase;
+}
+
+.hotel-cta .cta-icon {
+  width: 34px;
+  height: 34px;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border:
+    1px solid
+    rgba(24, 32, 25, 0.42);
+
+  border-radius: 50%;
+
+  transition:
+    background-color 0.35s ease,
+    color 0.35s ease,
+    transform 0.35s ease;
+}
+
+.hotel-cta:hover .cta-icon {
+  background: #182019;
+
+  color: #dfe3d8;
+
+  transform: translateX(4px);
+}
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.hotel-image-wrap {
+  flex: 1;
+
+  position: relative;
+
+  overflow: hidden;
+
+  min-height: 100vh;
+}
+
+.hotel-image {
+  position: absolute;
+
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  object-position: center center;
+
+  transition:
+    transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* =========================================
+   SUBTLE IMAGE HOVER
+========================================= */
+
+.hotel-image-wrap:hover .hotel-image {
+  transform: scale(1.025);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 850px) and (min-width: 769px) {
+  .hotel-spine {
+    flex: 0 0 48px;
+  }
+
+  .hotel-text {
+    flex: 0 0 48%;
+
+    padding: 50px 40px 50px 36px;
+  }
+
+  .hotel-heading {
+    font-size: 46px;
+
+    margin-bottom: 28px;
+  }
+
+  .hotel-copy {
+    font-size: 14px;
+
+    line-height: 1.65;
+  }
+
+  .hotel-copy--lead {
+    font-size: 15px;
+  }
+
+  .drop-cap {
+    font-size: 56px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .hotel-grid {
+    flex-direction: column;
+
+    min-height: auto;
+  }
+
+  /* -----------------------------------------
+     LABEL
+  ----------------------------------------- */
+
+  .hotel-spine {
+    flex: 0 0 auto;
+
+    justify-content: flex-start;
+
+    padding: 28px 22px 0;
+
+    border-right: 0;
+  }
+
+  .hotel-spine span {
+    writing-mode: horizontal-tb;
+
+    transform: none;
+
+    font-size: 9px;
+
+    letter-spacing: 0.24em;
+  }
+
+  /* -----------------------------------------
+     TEXT
+  ----------------------------------------- */
+
+  .hotel-text {
+    flex: 0 0 auto;
+
+    padding: 22px 22px 54px;
+  }
+
+  .hotel-heading {
+    font-size: clamp(
+      38px,
+      10vw,
+      48px
+    );
+
+    line-height: 1.02;
+
+    margin-bottom: 28px;
+  }
+
+  .hotel-copy {
+    max-width: none;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    margin-bottom: 20px;
+  }
+
+  .hotel-copy--lead {
+    font-size: 15px;
+  }
+
+  .drop-cap {
+    font-size: 54px;
+
+    margin-right: 8px;
+  }
+
+  /* -----------------------------------------
+     CTA
+  ----------------------------------------- */
+
+  .hotel-cta {
+    margin-top: 10px;
+
+    font-size: 9px;
+  }
+
+  /* -----------------------------------------
+     IMAGE
+  ----------------------------------------- */
+
+  .hotel-image-wrap {
+    min-height: 0;
+
+    height: 62vh;
+  }
+
+  .hotel-image {
+    position: absolute;
+
+    object-position: center center;
+  }
+
+  /* Disable hover zoom on touch devices */
+  .hotel-image-wrap:hover .hotel-image {
+    transform: none;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .hotel-text {
+    padding:
+      20px
+      20px
+      46px;
+  }
+
+  .hotel-heading {
+    font-size: 38px;
+  }
+
+  .hotel-copy {
+    font-size: 13.5px;
+
+    line-height: 1.7;
+  }
+
+  .hotel-copy--lead {
+    font-size: 14px;
+  }
+
+  .drop-cap {
+    font-size: 50px;
+  }
+
+  .hotel-image-wrap {
+    height: 58vh;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .hotel-image,
+  .hotel-text {
+    transition: none !important;
+  }
+
+  .hotel-image-wrap:hover .hotel-image {
+    transform: none;
+  }
+}

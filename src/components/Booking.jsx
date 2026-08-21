@@ -32,7 +32,8 @@ function Booking() {
         }}
       >
         <img
-          src="/gallery-sunset.jpg"
+         
+          src={`${import.meta.env.BASE_URL}gallery-sunset.jpg`}
           alt="Sunset overlooking the ocean at JULIETE"
           className="booking-image"
         />

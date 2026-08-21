@@ -11,7 +11,7 @@ const suites = [
     description:
       "A quiet room framed by the horizon, with natural textures and uninterrupted views of the sea.",
     details: "King bed · Ocean view",
-    image: "/suite-ocean.jpg",
+    image: `${import.meta.env.BASE_URL}suite-ocean.jpg`,
     featured: true,
   },
   {
@@ -20,7 +20,7 @@ const suites = [
     description:
       "Wrapped in pine and morning light, a slower kind of stay.",
     details: "King bed · Forest view",
-    image: "/suite-forest.jpg",
+    image: `${import.meta.env.BASE_URL}suite-forest.jpg`,
   },
   {
     number: "03",
@@ -28,7 +28,7 @@ const suites = [
     description:
       "A private retreat surrounded by native gardens and quiet paths.",
     details: "King bed · Garden view",
-    image: "/suite-garden.jpg",
+    image: `${import.meta.env.BASE_URL}suite-garden.jpg`,
   },
 ];
 

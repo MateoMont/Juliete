@@ -65,7 +65,7 @@ function Hero() {
       >
         <motion.img
           className="hero-image"
-          src="/hotel-hero.jpg"
+          src={`${import.meta.env.BASE_URL}hotel-hero.jpg`}
           alt="JULIETE boutique hotel surrounded by nature and ocean"
           initial={{
             scale: 1.05,

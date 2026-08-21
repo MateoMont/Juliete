@@ -5,22 +5,22 @@ const EASE = [0.22, 1, 0.36, 1];
 
 const images = [
   {
-    src: "/gallery-room.jpg",
+    src: `${import.meta.env.BASE_URL}gallery-room.jpg`,
     alt: "JULIETE room overlooking the ocean",
     className: "gallery-image gallery-image--large",
   },
   {
-    src: "/gallery-suite.jpg",
+    src: `${import.meta.env.BASE_URL}gallery-suite.jpg`,
     alt: "JULIETE suite with sea view",
     className: "gallery-image gallery-image--small",
   },
   {
-    src: "/gallery-ocean.jpg",
+    src: `${import.meta.env.BASE_URL}gallery-ocean.jpg`,
     alt: "Ocean and coastal landscape near JULIETE",
     className: "gallery-image gallery-image--medium",
   },
   {
-    src: "/gallery-sunset.jpg",
+    src: `${import.meta.env.BASE_URL}gallery-sunset.jpg`,
     alt: "Quiet sunset overlooking the ocean at JULIETE",
     className: "gallery-image gallery-image--small",
   },

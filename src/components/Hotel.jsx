@@ -26,10 +26,7 @@ function Hotel() {
           </h2>
 
          <p className="hotel-copy hotel-copy--lead">
-  Construida en la ladera del acantilado, donde el bosque de pinos
-  se abre al mar, JULIETE fue moldeada por su paisaje en lugar de
-  ser impuesta sobre él. Piedra local, madera recuperada y lino en
-  tonos inspirados en la línea de la marea.
+ Built into the cliffside, where the pine forest opens onto the sea, JULIETE was shaped by its landscape rather than imposed upon it. Local stone, reclaimed wood, and linen in tones inspired by the shoreline.
 </p>
 
           <p className="hotel-copy">
@@ -54,7 +51,7 @@ function Hotel() {
           transition={{ duration: 1.3, ease: EASE }}
         >
           <img
-            src="/hotel-facade.jpg"
+          src={`${import.meta.env.BASE_URL}hotel-facade.jpg`}
             alt="JULIETE facade seen from the pine forest"
             className="hotel-image"
           />

@@ -96,7 +96,7 @@ function Experience() {
         }}
       >
         <img
-          src="/experience-ocean.jpg"
+          src={`${import.meta.env.BASE_URL}experience-ocean.jpg`}
           alt="Watercrafts cruising on the sea near JULIETE"
           className="experience-image"
         />
